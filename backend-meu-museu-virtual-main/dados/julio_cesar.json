@@ -1,0 +1,81 @@
+{
+  "id": "julio_cesar",
+  "nome": "Júlio César",
+  "categoria": "Personagem histórico",
+  "biografia_resumida": "General e político romano (100 a.C. – 44 a.C.) que conquistou a Gália, venceu a guerra civil e tornou-se ditador de Roma, até ser assassinado por senadores nos Idos de Março.",
+  "biografia_completa": "Caio Júlio César nasceu em Roma em julho de 100 a.C., pertencente à antiga família patrícia dos Júlios, que reivindicava descendência da deusa Vênus, mas ligou-se politicamente à facção dos populares (populares), em oposição à aristocracia conservadora do Senado (optimates). Na juventude, sobreviveu às perseguições do ditador Sula, destacou-se pela oratória após estudar em Rodes — episódio marcado também por seu famoso sequestro por piratas na Cilícia — e percorreu todos os cargos do cursus honorum, tornando-se pontífice máximo (63 a.C.), pretor e cônsul em 59 a.C. Em 60 a.C., formou uma aliança informal de poder com o general Pompeu Magno e o riquíssimo Marco Licínio Crasso, conhecida como Primeiro Triunvirato, selada pelo casamento de sua filha Júlia com Pompeu. Como procônsul, conduziu entre 58 a.C. e 50 a.C. a Guerra das Gálias, subjugando tribos celtas e germânicas, realizando as primeiras incursões romanas na Britânia e vencendo a coalizão liderada por Vercingetórix no cerco de Alésia (52 a.C.). A campanha lhe rendeu imensa fortuna, prestígio popular e legiões extremamente leais. Com a morte de Crasso (53 a.C.) e de Júlia, a aliança ruiu e o Senado, apoiado por Pompeu, ordenou que César dissolvesse seu exército. Em janeiro de 49 a.C., César cruzou o rio Rubicão com a XIII Legião, desencadeando a guerra civil. Perseguiu os pompeianos pela Itália, Hispânia e Grécia, derrotando Pompeu decisivamente na Batalha de Farsalos (48 a.C.). Seguiu para o Egito, onde interveio na disputa dinástica ao lado de Cleópatra VII — com quem teve um filho, Cesarião —, venceu Fárnaces II em Zela ('Vim, vi, venci') e esmagou os últimos focos republicanos em Tapso (46 a.C.) e Munda (45 a.C.). De volta a Roma, acumulou poderes extraordinários, perdoou antigos adversários (política de clemência), ampliou o Senado, distribuiu terras a veteranos e pobres, reformou o calendário criando o calendário juliano (46 a.C.) e escreveu obras fundamentais como os Comentários sobre a Guerra Gálica. Nomeado ditador perpétuo (dictator perpetuo) no início de 44 a.C., despertou o temor de que pretendesse restaurar a monarquia. Em 15 de março de 44 a.C. (os Idos de Março), foi assassinado a punhaladas durante uma reunião do Senado na Cúria de Pompeu por uma conspiração de senadores liderada por Marco Júnio Bruto e Caio Cássio Longino. Sua morte mergulhou Roma em novas guerras civis, culminando no fim da República Romana e na ascensão de seu sobrinho-neto e filho adotivo Otaviano, o futuro imperador Augusto.",
+  "linha_do_tempo": [
+    {
+      "ano": "100 a.C.",
+      "evento": "Nascimento de Caio Júlio César em Roma",
+      "resultado": "Nasce em uma tradicional família patrícia romana (gens Julia).",
+      "consequencia": "Cresce em meio às crises políticas da República e aproxima-se da facção popular."
+    },
+    {
+      "ano": "63 a.C.",
+      "evento": "Eleição como Pontífice Máximo",
+      "resultado": "Assume o cargo religioso mais alto de Roma.",
+      "consequencia": "Ganha grande influência pública e prestígio político na capital."
+    },
+    {
+      "ano": "60 a.C.",
+      "evento": "Formação do Primeiro Triunvirato",
+      "resultado": "Aliança política informal entre César, Pompeu Magno e Marco Licínio Crasso.",
+      "consequencia": "Garante a César o consulado em 59 a.C. e o comando militar nas províncias da Gália."
+    },
+    {
+      "ano": "58–50 a.C.",
+      "evento": "Guerra das Gálias e expedições à Britânia",
+      "resultado": "Conquista toda a Gália para Roma, culminando na rendição de Vercingetórix em Alésia (52 a.C.).",
+      "consequencia": "Torna César imensamente rico, popular e comandante de legiões fiéis, despertando temor no Senado."
+    },
+    {
+      "ano": "49 a.C.",
+      "evento": "Travessia do rio Rubicão",
+      "resultado": "Entra armado na Itália à frente da XIII Legião, desafiando a ordem do Senado.",
+      "consequencia": "Inicia a guerra civil contra a facção senatorial liderada por Pompeu."
+    },
+    {
+      "ano": "48 a.C.",
+      "evento": "Batalha de Farsalos",
+      "resultado": "Vitória decisiva sobre o exército de Pompeu na Grécia.",
+      "consequencia": "Pompeu foge para o Egito, onde é assassinado, e César consolida sua hegemonia militar."
+    },
+    {
+      "ano": "48–47 a.C.",
+      "evento": "Intervenção no Egito e campanha no Ponto",
+      "resultado": "Apoia Cleópatra VII pelo trono egípcio e derrota Fárnaces II na Batalha de Zela ('Veni, vidi, vici').",
+      "consequencia": "Assegura o abastecimento de cereais do Egito e pacifica o Oriente romano."
+    },
+    {
+      "ano": "46 a.C.",
+      "evento": "Batalha de Tapso e reforma do calendário",
+      "resultado": "Derrota forças republicanas no norte da África e institui o calendário juliano.",
+      "consequencia": "Elimina grande parte da resistência senatorial e estabelece a base do calendário ocidental moderno."
+    },
+    {
+      "ano": "45 a.C.",
+      "evento": "Batalha de Munda",
+      "resultado": "Vence os últimos exércitos pompeianos na Hispânia.",
+      "consequencia": "Encerra a guerra civil e deixa César sem oposição militar organizada em todo o mundo romano."
+    },
+    {
+      "ano": "44 a.C.",
+      "evento": "Ditador perpétuo e assassinato nos Idos de Março",
+      "resultado": "É nomeado ditador vitalício e assassinado em 15 de março por senadores liderados por Bruto e Cássio.",
+      "consequencia": "Desencadeia novas guerras civis que levam ao fim da República e à ascensão de Otaviano (Augusto)."
+    }
+  ],
+  "conquistas": [
+    "Conquistou toda a Gália (região das atuais França, Bélgica e partes da Suíça e Alemanha), expandindo as fronteiras de Roma até o rio Reno e o oceano Atlântico.",
+    "Liderou as primeiras expedições militares romanas à ilha da Britânia e cruzou o rio Reno para conter tribos germânicas.",
+    "Venceu a guerra civil contra Pompeu Magno e a facção conservadora do Senado (optimates).",
+    "Acumulou os cargos de cônsul, pontífice máximo e ditador perpétuo, centralizando o governo romano.",
+    "Reformou o calendário romano criando o calendário juliano, com 365 dias e ano bissexto a cada quatro anos.",
+    "Promoveu amplas reformas sociais e administrativas: distribuiu terras a veteranos e cidadãos pobres, concedeu cidadania romana a habitantes de províncias e reorganizou dívidas e obras públicas.",
+    "Deixou obras literárias e históricas clássicas em latim, como 'Comentários sobre a Guerra Gálica' e 'Comentários sobre a Guerra Civil'."
+  ],
+  "fontes": [
+    "https://pt.wikipedia.org/wiki/Júlio_César (conferir e complementar com outras fontes)"
+  ]
+}

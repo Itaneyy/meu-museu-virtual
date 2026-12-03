@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Logs gerados nos testes (copie o que precisar para o relatório)
+logs/*
+!logs/.gitkeep
+
+# Sistema / editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,92 @@
+{
+  "id": "alexandre",
+  "nome": "Alexandre, o Grande",
+  "categoria": "Personagem histórico",
+  "biografia_resumida": "Rei da Macedônia (356 a.C. – 323 a.C.) que, em pouco mais de uma década, construiu um dos maiores impérios da Antiguidade, da Grécia até o noroeste da Índia.",
+  "biografia_completa": "Alexandre III da Macedônia nasceu em julho de 356 a.C., em Pela, filho do rei Filipe II e da princesa Olímpia de Epiro. Na juventude, foi educado por Aristóteles em Mieza, onde estudou filosofia, ciências, medicina e literatura — nutrindo grande admiração pela Ilíada de Homero e pelo herói Aquiles. Ainda jovem, domou o lendário cavalo Bucéfalo e comandou a cavalaria macedônia na vitória decisiva de Queroneia (338 a.C.), que consolidou o domínio macedônio sobre a Grécia. Tornou-se rei em 336 a.C., aos 20 anos, após o assassinato de seu pai, eliminando rivais internos e reprimindo revoltas gregas, incluindo a destruição de Tebas. Em 334 a.C., atravessou o Helesponto para invadir o vasto Império Aquemênida (Persa), governado por Dario III. Apoiado na falange macedônia e na cavalaria dos Companheiros, venceu os persas nas batalhas do Granico (334 a.C.), Isso (333 a.C.) e Gaugamela (331 a.C.), mantendo-se invicto em campo. Conquistou a Fenícia após o longo cerco a Tiro e foi recebido como libertador no Egito, onde foi proclamado faraó, consultou o oráculo de Amon em Siwa e fundou Alexandria. Após tomar as capitais persas — Babilônia, Susa e Persépolis —, passou a adotar costumes locais e promoveu casamentos entre macedônios e nobres persas (como sua própria união com a princesa bactriana Roxana) para integrar os povos do império, medida que gerou atritos com seus generais veteranos. Seguiu pela Ásia Central até o noroeste da Índia, derrotando o rei Poro na Batalha do Hidaspes (326 a.C.), mas suas tropas, exaustas após anos de campanha, amotinaram-se às margens do rio Hífase e recusaram-se a avançar. De retorno à Babilônia, perdeu seu grande amigo e general Heféstion e morreu em junho de 323 a.C., aos 32 anos, vítima provável de febre (como tifoide ou malária) ou envenenamento, sem deixar um herdeiro adulto definido. Após sua morte, o império foi dividido entre seus generais, os diádocos, dando origem aos reinos helenísticos e espalhando a língua e a cultura gregas pelo Oriente, processo conhecido como helenismo.",
+  "linha_do_tempo": [
+    {
+      "ano": "356 a.C.",
+      "evento": "Nascimento de Alexandre em Pela",
+      "resultado": "Nasce na capital da Macedônia, filho de Filipe II e Olímpia.",
+      "consequencia": "É preparado como herdeiro do trono e recebe educação de Aristóteles."
+    },
+    {
+      "ano": "338 a.C.",
+      "evento": "Batalha de Queroneia",
+      "resultado": "Aos 18 anos, lidera a cavalaria macedônia na vitória sobre Atenas e Tebas.",
+      "consequencia": "Garante a hegemonia da Macedônia sobre as cidades-Estado gregas."
+    },
+    {
+      "ano": "336 a.C.",
+      "evento": "Alexandre torna-se rei da Macedônia",
+      "resultado": "Assume o trono aos 20 anos após o assassinato de Filipe II.",
+      "consequencia": "Suprime revoltas na Grécia (destruindo Tebas) e assume o plano de invadir a Pérsia."
+    },
+    {
+      "ano": "334 a.C.",
+      "evento": "Travessia do Helesponto e Batalha do Granico",
+      "resultado": "Primeira grande vitória sobre as forças persas na Ásia Menor.",
+      "consequencia": "Liberta cidades gregas da região e abre caminho para o interior da Ásia Menor."
+    },
+    {
+      "ano": "333 a.C.",
+      "evento": "Nó Górdio e Batalha de Isso",
+      "resultado": "Derrota o exército liderado pessoalmente por Dario III, que foge do campo de batalha.",
+      "consequencia": "Abre passagem para a conquista da Síria, da Fenícia e do Egito."
+    },
+    {
+      "ano": "332 a.C.",
+      "evento": "Cerco de Tiro e entrada no Egito",
+      "resultado": "Conquista a ilha fortificada de Tiro após sete meses de cerco e assume o controle do Egito sem resistência.",
+      "consequencia": "É coroado faraó e visita o oráculo de Amon no oásis de Siwa."
+    },
+    {
+      "ano": "331 a.C.",
+      "evento": "Fundação de Alexandria, no Egito",
+      "resultado": "Cidade fundada na costa do Mediterrâneo, no delta do Nilo.",
+      "consequencia": "Torna-se um dos maiores centros de comércio, ciência e cultura helenística da Antiguidade."
+    },
+    {
+      "ano": "331 a.C.",
+      "evento": "Batalha de Gaugamela",
+      "resultado": "Vitória decisiva sobre Dario III na Mesopotâmia.",
+      "consequencia": "Colapsa o poder central do Império Aquemênida e abre caminho para Babilônia, Susa e Persépolis."
+    },
+    {
+      "ano": "327 a.C.",
+      "evento": "Campanha na Ásia Central e casamento com Roxana",
+      "resultado": "Subjuga a Báctria e a Sogdiana e casa-se com a princesa local Roxana.",
+      "consequencia": "Consolida a fronteira oriental e prepara a expedição rumo ao vale do Indo."
+    },
+    {
+      "ano": "326 a.C.",
+      "evento": "Batalha do Hidaspes e motim no rio Hífase",
+      "resultado": "Vitória sobre o rei Poro e seus elefantes de guerra na Índia, seguida pela recusa das tropas em continuar marchando.",
+      "consequencia": "Define o limite máximo da expansão oriental e inicia a longa marcha de retorno."
+    },
+    {
+      "ano": "324 a.C.",
+      "evento": "Casamentos de Susa e morte de Heféstion",
+      "resultado": "Promove casamentos em massa entre oficiais macedônios e nobres persas; perde seu amigo mais próximo, Heféstion.",
+      "consequencia": "Aumenta tensões culturais no exército e abala profundamente Alexandre."
+    },
+    {
+      "ano": "323 a.C.",
+      "evento": "Morte de Alexandre na Babilônia",
+      "resultado": "Morre em junho de 323 a.C., aos 32 anos, após dias de febre intensa, sem deixar herdeiro adulto.",
+      "consequencia": "O império é dividido entre os diádocos, seus generais, inaugurando o Período Helenístico."
+    }
+  ],
+  "conquistas": [
+    "Unificou e manteve o controle sobre as cidades-Estado gregas após a morte de Filipe II.",
+    "Derrotou o Império Aquemênida (Persa) de Dario III, conquistando Ásia Menor, Síria, Fenícia, Egito, Mesopotâmia e Pérsia.",
+    "Criou um império que se estendia da Grécia e do Egito até a Ásia Central e o noroeste da Índia.",
+    "Manteve-se invicto em todas as batalhas que comandou pessoalmente.",
+    "Fundou mais de vinte cidades ao longo de suas campanhas, destacando-se Alexandria, no Egito.",
+    "Promoveu a fusão entre elementos gregos e orientais, difundindo a língua e a cultura gregas pelo Oriente (helenismo)."
+  ],
+  "fontes": [
+    "https://pt.wikipedia.org/wiki/Alexandre,_o_Grande (conferir e complementar com outras fontes)"
+  ]
+}

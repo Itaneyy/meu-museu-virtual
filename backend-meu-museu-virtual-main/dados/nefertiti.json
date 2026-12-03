@@ -1,0 +1,62 @@
+{
+  "id": "nefertiti",
+  "nome": "Nefertiti",
+  "categoria": "Personagem histórico",
+  "biografia_resumida": "Rainha do Egito Antigo (c. 1370 a.C. – c. 1330 a.C.), esposa principal do faraó Akhenaton, teve papel central na revolução religiosa que instituiu o culto ao deus Aton. Seu busto é um dos maiores ícones da arte egípcia.",
+  "biografia_completa": "Neferneferuaton Nefertiti (c. 1370 a.C. – c. 1330 a.C.) foi uma das rainhas mais poderosas e influentes do Egito Antigo, vivendo durante a 18ª Dinastia, no auge do Novo Império. Embora sua origem exata ainda seja debatida pelos egiptólogos — muitos a consideram filha de Ay, alto conselheiro da corte que mais tarde se tornaria faraó, enquanto outras hipóteses sugerem ascendência estrangeira (como a princesa Tadukhipa, de Mitani) —, ela ascendeu ao posto de Grande Esposa Real de Amenhotep IV. Por volta do quinto ano de reinado, o faraó mudou seu nome para Akhenaton e promoveu uma radical reforma religiosa conhecida como Período de Amarna, substituindo o culto tradicional aos deuses liderados por Amon pela adoração exclusiva ao disco solar, Aton, em uma das primeiras experiências de culto monoteísta ou monolátrico da história. O casal real abandonou Tebas e fundou uma nova capital planejada, Aketaton ('Horizonte de Aton', atual Tell el-Amarna), onde Nefertiti recebeu o título adicional de Neferneferuaton ('Belas são as belezas de Aton'). Nas inscrições, relevos e templos de Karnak e Amarna, Nefertiti detém um protagonismo inédito para uma consorte egípcia: aparece em escala igual à do faraó, oficiando rituais sagrados diretamente a Aton, conduzindo carruagens reais e até representada na pose tradicionalmente exclusiva dos reis subjugando inimigos do Egito. Com Akhenaton, teve seis filhas conhecidas — Meritaton, Meketaton, Ankesenpaaton (futura esposa de Tutancâmon), Neferneferuaton Tasherit, Neferneferure e Setepenre —, que frequentemente figuram em cenas íntimas e naturalistas características da arte amarniana. Após o 12º ano de reinado de Akhenaton (c. 1340 a.C.), o nome de Nefertiti desaparece gradualmente dos registros oficiais; embora antigamente se acreditasse que ela tivesse morrido ou caído em desgraça, estudos mais recentes indicam que ela pode ter sido elevada à condição de corregente ao lado do marido e governado brevemente como faraó sob o nome de Ankhkheperure Neferneferuaton (ou Smenkhkare) antes da ascensão de Tutancâmon. Após o fim do Período de Amarna, os sacerdotes de Amon restauraram a religião tradicional e tentaram apagar a memória da família real de seus monumentos. Sua imagem imortalizou-se em dezembro de 1912, quando a missão arqueológica alemã liderada por Ludwig Borchardt descobriu seu célebre busto policromado de calcário e estuque na oficina do escultor real Tutmés, em Amarna — obra-prima hoje exposta no Neues Museum de Berlim e símbolo universal da arte egípcia.",
+  "linha_do_tempo": [
+    {
+      "ano": "c. 1370 a.C.",
+      "evento": "Nascimento de Nefertiti",
+      "resultado": "Data aproximada; provavelmente nascida em Tebas ou Acmim, possivelmente ligada à família do futuro faraó Ay.",
+      "consequencia": "É educada na corte egípcia e casa-se com o príncipe herdeiro Amenhotep (futuro Amenhotep IV)."
+    },
+    {
+      "ano": "c. 1353 a.C.",
+      "evento": "Ascensão como Grande Esposa Real",
+      "resultado": "Com a coroação de Amenhotep IV, Nefertiti torna-se a principal rainha do Egito.",
+      "consequencia": "Passa a exercer papel religioso e político inédito ao lado do rei, com templos próprios dedicados a ela em Karnak."
+    },
+    {
+      "ano": "c. 1348 a.C.",
+      "evento": "Reforma religiosa de Aton e mudança de nomes",
+      "resultado": "O faraó adota o nome Akhenaton e Nefertiti recebe o epíteto Neferneferuaton, marginalizando o clero de Amon.",
+      "consequencia": "Transformação profunda na religião, na política e na estética artística do Egito (estilo naturalista de Amarna)."
+    },
+    {
+      "ano": "c. 1346 a.C.",
+      "evento": "Fundação da nova capital Aketaton (Amarna)",
+      "resultado": "A corte real transfere-se de Tebas para a nova cidade construída no Médio Egito em honra a Aton.",
+      "consequencia": "Aketaton torna-se o centro administrativo, religioso e artístico do império durante o reinado do casal."
+    },
+    {
+      "ano": "c. 1340 a.C.",
+      "evento": "Desaparecimento dos registros como rainha e possível corregência",
+      "resultado": "Após o 12º ano de reinado de Akhenaton (e a morte da princesa Meketaton), seu nome como esposa real deixa de aparecer.",
+      "consequencia": "Historiadores debatem se faleceu ou se assumiu poderes reais como corregente/faraó Neferneferuaton."
+    },
+    {
+      "ano": "c. 1336–1332 a.C.",
+      "evento": "Morte e restauração do culto tradicional",
+      "resultado": "Falece em data incerta no fim do Período de Amarna; pouco depois, Tutancâmon abandona Aketaton e restaura Amon.",
+      "consequencia": "Monumentos de Amarna são desmontados e os nomes de Akhenaton e Nefertiti são apagados das listas reais."
+    },
+    {
+      "ano": "1912",
+      "evento": "Descoberta do busto de Nefertiti em Amarna",
+      "resultado": "A equipe do arqueólogo alemão Ludwig Borchardt encontra o busto intacto na oficina do escultor Tutmés.",
+      "consequencia": "Levado à Alemanha e exibido em Berlim, torna-se uma das obras mais famosas da história da arte mundial."
+    }
+  ],
+  "conquistas": [
+    "Exerceu autoridade religiosa e política sem precedentes para uma rainha consorte no Egito Antigo, sendo retratada em igualdade de tamanho e poder com o faraó.",
+    "Liderou, ao lado de Akhenaton, a revolução religiosa do atonismo, centralizando o culto oficial no deus solar Aton.",
+    "Participou diretamente da fundação e consolidação de Aketaton (atual Amarna) como nova capital religiosa e administrativa do Egito.",
+    "Impulsionou o florescimento da arte amarniana, marcada pelo realismo, movimento e representação íntima da família real.",
+    "Segundo fortes hipóteses egiptológicas, governou o Egito como corregente ou faraó feminina (Neferneferuaton) nos anos finais da 18ª Dinastia.",
+    "Tornou-se um dos maiores ícones culturais e artísticos da Antiguidade através de seu busto esculpido por Tutmés."
+  ],
+  "fontes": [
+    "https://pt.wikipedia.org/wiki/Nefertiti (conferir e complementar com outras fontes)"
+  ]
+}
