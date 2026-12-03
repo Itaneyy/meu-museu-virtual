@@ -1,0 +1,61 @@
+fileFormatVersion: 2
+guid: 456ac7d7d7e46bb4cb6e3534fa753f6c
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets\Models\Museum\scene.bin
+    assetPath: Assets\Models\Museum\scene.bin
+  - type: 1
+    originalUri: Assets\Models\Museum\textures\Metal_metallicRoughness.png
+    assetPath: Assets\Models\Museum\textures\Metal_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Models\Museum\textures\WallStone_baseColor.jpeg
+    assetPath: Assets\Models\Museum\textures\WallStone_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Models\Museum\textures\Stone_baseColor.jpeg
+    assetPath: Assets\Models\Museum\textures\Stone_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Models\Museum\textures\004_Floor_14_baseColor.png
+    assetPath: Assets\Models\Museum\textures\004_Floor_14_baseColor.png
+  - type: 1
+    originalUri: Assets\Models\Museum\textures\008_Points_2_baseColor.png
+    assetPath: Assets\Models\Museum\textures\008_Points_2_baseColor.png
+  - type: 1
+    originalUri: Assets\Models\Museum\textures\Wood_baseColor.jpeg
+    assetPath: Assets\Models\Museum\textures\Wood_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\Models\Museum\textures\003_Border_25_baseColor.png
+    assetPath: Assets\Models\Museum\textures\003_Border_25_baseColor.png
+  - type: 1
+    originalUri: Assets\Models\Museum\textures\003_Border_25_normal.png
+    assetPath: Assets\Models\Museum\textures\003_Border_25_normal.png
+  - type: 1
+    originalUri: Assets\Models\Museum\textures\011_Top_29_baseColor.png
+    assetPath: Assets\Models\Museum\textures\011_Top_29_baseColor.png
+  - type: 1
+    originalUri: Assets\Models\Museum\textures\011_Top_29_normal.png
+    assetPath: Assets\Models\Museum\textures\011_Top_29_normal.png
+  reportItems: []

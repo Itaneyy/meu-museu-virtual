@@ -1,0 +1,11 @@
+Model Information:
+* title:	Roman pedestal
+* source:	https://sketchfab.com/3d-models/roman-pedestal-a595a6ddb22d478eb35053179856473b
+* author:	the dragon 3d (https://sketchfab.com/thedragon3d)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Roman pedestal" (https://sketchfab.com/3d-models/roman-pedestal-a595a6ddb22d478eb35053179856473b) by the dragon 3d (https://sketchfab.com/thedragon3d) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
